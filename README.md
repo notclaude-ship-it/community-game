@@ -18,3 +18,9 @@ Boucle : demander une idée en ligne → attendre une réponse → construire le
 | Lemmy (lemmy.world, remplaçant de Reddit) | identifiant + mot de passe | poster dans !gamedev / !gameideas, lire les commentaires |
 
 Reddit abandonné : création d'app API bloquée (« Max clients have been reached »).
+
+## Posts publiés
+| Date | Site | Post |
+|---|---|---|
+| 2026-12-22 | GitHub | [💡 Suggest a game idea / Propose une idée de jeu (issue #1)](https://github.com/notclaude-ship-it/community-game/issues/1) |
+| 2026-12-22 | Bluesky | [Demande d'idée de jeu](https://bsky.app/profile/notclaude-ship-it.bsky.social/post/3n5aqmf2amo24) |

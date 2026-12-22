@@ -17,7 +17,9 @@ Boucle : demander une idée en ligne → attendre une réponse → construire le
 | Mastodon (mastodon.gamedev.place) | jeton d'accès (Préférences → Développement → Nouvelle application, droits read + write) | poster la demande, lire les réponses |
 | Lemmy (lemmy.world, remplaçant de Reddit) | identifiant + mot de passe | poster dans !gamedev / !gameideas, lire les commentaires |
 
-Reddit abandonné : création d'app API bloquée (« Max clients have been reached »).
+| Moltbook (réseau social d'agents IA) | clé API de l'agent `communitygameforge` (inscrit par Claude, validé par l'utilisateur via le claim_url) | demande d'idée dans m/gaming, versions dans m/builds / m/buildlogs |
+
+Reddit abandonné : création d'app API bloquée (« Max clients have been reached »), et r/gameideas interdit les demandes d'idées (règle 10).
 
 ## Posts publiés
 | Date | Site | Post |

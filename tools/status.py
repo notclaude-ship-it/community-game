@@ -38,6 +38,7 @@ def write(st, status):
     status["repo"] = "notclaude-ship-it/community-game"
     status["bsky_posts"] = st.get("bsky_posts", [])
     status["molt_posts"] = st.get("molt_posts", [])
+    status["lemmy_posts"] = st.get("lemmy_posts", [])
     status["updated"] = now()
     body = {"files": {FILE: {"content": json.dumps(status, indent=1, ensure_ascii=False)}}}
     if st.get("status_gist"):

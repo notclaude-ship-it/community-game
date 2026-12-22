@@ -123,6 +123,19 @@ public class Checker {
         moltWalk(postId, d.optJSONArray("comments"), out);
     }
 
+    static void lemmy(long postId, List<JSONObject> out) throws Exception {
+        JSONObject d = new JSONObject(get("https://lemmy.world/api/v3/comment/list?sort=New&type_=All&limit=50&post_id=" + postId));
+        JSONArray cs = d.optJSONArray("comments");
+        for (int i = 0; cs != null && i < cs.length(); i++) {
+            JSONObject v = cs.getJSONObject(i);
+            JSONObject c = v.getJSONObject("comment"), who = v.getJSONObject("creator");
+            if ("notclaude_ship_it".equals(who.optString("name")) && who.optString("actor_id").contains("lemmy.world")) continue;
+            String host = Uri.parse(who.optString("actor_id")).getHost();
+            out.add(item("lemmy-" + c.getLong("id"), "Lemmy", "reponse", who.optString("name") + "@" + host,
+                    c.optString("content"), c.optString("ap_id"), c.optString("published")));
+        }
+    }
+
     static String phaseLabel(String p) {
         if (p == null) return "inconnu";
         switch (p) {
@@ -161,6 +174,10 @@ public class Checker {
         JSONArray mp = status.optJSONArray("molt_posts");
         for (int i = 0; mp != null && i < mp.length(); i++) {
             try { moltbook(mp.getString(i), items); } catch (Exception e) { errors.append("Moltbook : ").append(e.getMessage()).append('\n'); }
+        }
+        JSONArray lp = status.optJSONArray("lemmy_posts");
+        for (int i = 0; lp != null && i < lp.length(); i++) {
+            try { lemmy(lp.getLong(i), items); } catch (Exception e) { errors.append("Lemmy : ").append(e.getMessage()).append('\n'); }
         }
 
         boolean seeded = sp.getBoolean("seeded", false);

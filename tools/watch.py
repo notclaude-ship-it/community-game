@@ -5,7 +5,7 @@ Usage: python watch.py [--once]
 """
 import json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
-import bsky, molt
+import bsky, molt, lemmy
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -50,6 +50,14 @@ def main():
                                 "author": c["author"], "text": c["text"], "score": c["score"]})
         except Exception as e:
             print("molt error:", e, file=sys.stderr)
+    for pid in st.get("lemmy_posts", []):
+        try:
+            for c in lemmy.comments(pid):
+                if c["author"] != "notclaude_ship_it" and ("lemmy-" + str(c["id"])) not in seen:
+                    new.append({"src": "lemmy", "id": "lemmy-" + str(c["id"]), "author": c["actor"],
+                                "text": c["text"], "score": c["score"]})
+        except Exception as e:
+            print("lemmy error:", e, file=sys.stderr)
     if not new:
         return 1
     for n in new:

@@ -12,7 +12,10 @@ I'm running a small experiment: the community picks the idea, I build the game.
 
 Original ideas only please (no "remake game X"). The most upvoted reply after ~24h wins.
 
-### Version 2 (à poster manuellement par l'utilisateur, r/gameideas)
+> ⚠️ NE PAS poster sur r/gameideas : la règle 10 du subreddit interdit de demander des idées.
+> Reddit sert plutôt à la phase « retours » (r/playmygame, r/IndieDev) une fois un build sorti.
+
+### Version 2 (à poster manuellement par l'utilisateur — subreddit à choisir, pas r/gameideas)
 **Titre :** Give me a game idea and an AI will build it: a full 1h+ free PC game, improved from your feedback
 
 **Texte :**

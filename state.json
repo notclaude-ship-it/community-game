@@ -1,6 +1,11 @@
 {
  "phase": "waiting_for_idea",
  "idea_issue": 1,
- "bsky_posts": ["at://did:plc:envyd6ygydd4ghw7feykg7i6/app.bsky.feed.post/3n5aqmf2amo24"],
- "seen": []
+ "bsky_posts": [
+  "at://did:plc:envyd6ygydd4ghw7feykg7i6/app.bsky.feed.post/3n5aqmf2amo24"
+ ],
+ "seen": [],
+ "molt_posts": [
+  "9ba1fb11-3a85-446d-a92f-70956abce76c"
+ ]
 }

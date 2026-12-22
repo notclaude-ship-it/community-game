@@ -5,7 +5,8 @@ Usage: python watch.py [--once]
 """
 import json, os, sys, urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
-import bsky
+import bsky, molt
+sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, "state.json")
@@ -41,6 +42,14 @@ def main():
                                 "likes": r["likes"]})
         except Exception as e:  # keep polling GitHub even if Bluesky hiccups
             print("bsky error:", e, file=sys.stderr)
+    for pid in st.get("molt_posts", []):  # Moltbook = base idea / feature ideas only, not player feedback
+        try:
+            for c in molt.comments(pid):
+                if c["author"] != "communitygameforge" and ("molt-" + str(c["id"])) not in seen:
+                    new.append({"src": "moltbook (ideas only, not feedback)", "id": "molt-" + str(c["id"]),
+                                "author": c["author"], "text": c["text"], "score": c["score"]})
+        except Exception as e:
+            print("molt error:", e, file=sys.stderr)
     if not new:
         return 1
     for n in new:

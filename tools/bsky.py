@@ -6,6 +6,7 @@ Usage:
 Credentials come from env BSKY_USER / BSKY_PASS (app password).
 """
 import json, os, re, sys, urllib.request, urllib.parse, datetime
+sys.stdout.reconfigure(encoding="utf-8")
 
 API = "https://bsky.social/xrpc/"
 

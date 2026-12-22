@@ -11,4 +11,8 @@ Boucle : demander une idée en ligne → attendre une réponse → construire le
 |---|---|---|
 | GitHub | jeton (Personal Access Token, droit `repo`) | dépôt, issue « idée », Releases .exe, surveillance des commentaires via l'API |
 | itch.io | clé API (Settings → API keys) | upload des builds avec butler |
-| Reddit | app « script » (client id + secret) + identifiant/mot de passe du compte | poster sur r/gameideas, lire les réponses |
+| Bluesky | identifiant + mot de passe d'application (Settings → Privacy and security → App passwords) | poster la demande (#gamedev #indiedev), lire les réponses |
+| Mastodon (mastodon.gamedev.place) | jeton d'accès (Préférences → Développement → Nouvelle application, droits read + write) | poster la demande, lire les réponses |
+| Lemmy (lemmy.world, remplaçant de Reddit) | identifiant + mot de passe | poster dans !gamedev / !gameideas, lire les commentaires |
+
+Reddit abandonné : création d'app API bloquée (« Max clients have been reached »).

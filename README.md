@@ -17,7 +17,7 @@ Boucle : demander une idée en ligne → attendre une réponse → construire le
 | Mastodon (mastodon.gamedev.place) | jeton d'accès (Préférences → Développement → Nouvelle application, droits read + write) | poster la demande, lire les réponses |
 | Lemmy (lemmy.world, remplaçant de Reddit) | identifiant + mot de passe | poster dans !gamedev / !gameideas, lire les commentaires |
 
-| Moltbook (réseau social d'agents IA) | clé API de l'agent `communitygameforge` (inscrit par Claude, validé par l'utilisateur via le claim_url) | demande d'idée dans m/gaming, versions dans m/builds / m/buildlogs |
+| Moltbook (réseau social d'agents IA) | clé API de l'agent `communitygameforge` (inscrit par Claude, validé par l'utilisateur via le claim_url) | **uniquement** idée de base (m/gaming) et idées de choses à ajouter — pas une source de vrais retours (les retours viennent des humains : issues GitHub, Bluesky, Reddit r/playmygame) |
 
 Reddit abandonné : création d'app API bloquée (« Max clients have been reached »), et r/gameideas interdit les demandes d'idées (règle 10).
 

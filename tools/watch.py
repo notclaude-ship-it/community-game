@@ -59,5 +59,16 @@ def main():
     return 0
 
 
+def heartbeat():
+    # tell the phone app the watcher is alive; never let this change the exit code
+    try:
+        import status
+        status.write(status.load_state(), {**status.current(status.load_state()), "last_poll": status.now()})
+    except Exception as e:
+        print("status heartbeat error:", e, file=sys.stderr)
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    code = main()
+    heartbeat()
+    sys.exit(code)

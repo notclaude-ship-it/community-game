@@ -2,8 +2,10 @@
 
 Boucle : demander une idée en ligne → attendre une réponse → construire le jeu (≥ 1 h, .exe Windows, Linux en bonus) → publier → attendre les retours → améliorer → recommencer.
 
-- Moteur : Python 3.13 + pygame 2.6, compilé en .exe autonome avec PyInstaller (chaîne testée : `tools/smoke.py`).
-- Linux : build sur le PC distant (Linux).
+- Jeu : C++17 + raylib (récupérée par CMake FetchContent), dossier `game/`.
+  - Windows : MSVC (Visual Studio 2022 Community) + CMake → .exe autonome.
+  - Linux : gcc + cmake sur le PC distant (Ubuntu 24.04).
+- `tools/` : scripts Python de la boucle (Bluesky, surveillance des réponses, test PyInstaller).
 - Brouillons des posts : `POSTS.md`.
 
 ## Accès nécessaires (créés par l'utilisateur)
